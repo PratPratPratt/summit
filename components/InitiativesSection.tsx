@@ -24,14 +24,14 @@ const initiatives = [
     council: 'Artificial Intelligence Committee',
     title: 'AI Education Workshops',
     description: 'Hosting workshops and seminars to educate students and staff about the ethical use of AI, its applications in various fields, and how to leverage AI tools for learning and creativity.',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: 'image1.jpeg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
     council: 'Community Service Committee',
     title: 'Pinktober',
     description: 'Hosting Breast Cancer Awareness Month activities, including fundraising events, educational sessions, and community outreach programs to support breast cancer research and patients.',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: '', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
@@ -45,7 +45,7 @@ const initiatives = [
     council: 'Events and Outreach Committee',
     title: 'DUSCAN',
     description: 'Hosting a virtual internation exchange forum where students of our school can interact with students from other international schools, sharing cultures, ideas, and experiences to foster global understanding and friendships.',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: 'image4.jpeg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
@@ -59,14 +59,14 @@ const initiatives = [
     council: 'STEM Committee',
     title: 'Dubai Scholars Water Rocket Competition',
     description: 'Organizing an inter-school competition where students build and launch water rockets, promoting STEM learning through hands-on experience in physics, engineering, and teamwork.',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: 'image3.jpeg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
     council: 'Dubai Scholars GirlUp Club',
     title: 'Gender Equality Debates and Community Drive Teams',
     description: 'Organizing debates on the topic of equality and leading by fundraising community initiatives',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: 'image5.jpeg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
