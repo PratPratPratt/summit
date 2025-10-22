@@ -24,14 +24,14 @@ const initiatives = [
     council: 'Artificial Intelligence Committee',
     title: 'AI Education Workshops',
     description: 'Hosting workshops and seminars to educate students and staff about the ethical use of AI, its applications in various fields, and how to leverage AI tools for learning and creativity.',
-    image: 'image1.jpeg', // Place this image in public/initiatives/
+    image: 'image2.jpg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
     council: 'Community Service Committee',
     title: 'Pinktober',
     description: 'Hosting Breast Cancer Awareness Month activities, including fundraising events, educational sessions, and community outreach programs to support breast cancer research and patients.',
-    image: '', // Place this image in public/initiatives/
+    image: 'pinktober.jpg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
@@ -52,7 +52,7 @@ const initiatives = [
     council: 'Yusai\'d Committee',
     title: 'Project Hayat and Project Taawun',
     description: 'Opportunities for students to engage in meaningful community service projects that support our local community\'s ecological wellbeing and workers\' welfare.',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: 'yusaid.jpg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
@@ -73,35 +73,35 @@ const initiatives = [
     council: 'TEDx Organising Committee',
     title: 'TEDx Circles',
     description: 'An interesting opportunity for students and teachers alike to discuss and reflect upon the TEDx presentations in our school allowing for the sharing of ideas and perspectives.',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: 'tedx.png', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
     council: 'Media and Communications Committee',
     title: 'Student and Alumni Takeovers',
     description: 'An Instagram page takeover by students and alumni to showcase their experiences and achievements, creating a sense of community and inspiring current students.',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: 'media.jpg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
     council: 'Sustainability Committee',
     title: 'Hydroponics Farm',
     description: 'A student-led initiative to design, build, and maintain a hydroponics farm on school grounds, developing sustainable agriculture practices and educating the school community about farming practices.',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: 'hydroponics.jpg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
     council: 'Wellbeing Committee',
     title: 'Gratitude Wall',
     description: 'A dedicated space where students and staff can post notes of gratitude and positive affirmations, fostering a culture of appreciation and mental well-being within the school community.',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: 'bulletin.jpg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
   {
     council: 'Arts and Culture Committee',
     title: 'Community Stage',
     description: 'An opportunity for students to showcase their talents in music, drama, and dance through regular performances open to the school',
-    image: 'sports.png', // Place this image in public/initiatives/
+    image: 'community.jpg', // Place this image in public/initiatives/
     color: 'border-blue-500'
   },
 ];
